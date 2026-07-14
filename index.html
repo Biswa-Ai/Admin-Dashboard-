@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biswajit Admin Panel | Secure Access</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <!-- Login Screen -->
+        <section id="login-screen" class="screen">
+            <div class="login-card">
+                <h2 style="color:var(--gold)">Admin Login</h2>
+                <form id="loginForm">
+                    <input type="text" id="adminUser" placeholder="Username" required>
+                    <input type="password" id="adminPass" placeholder="Password" required>
+                    <button type="submit" id="loginBtn">SIGN IN</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Dashboard Screen -->
+        <section id="dashboard-screen" class="screen hidden">
+            <nav class="sidebar">
+                <button onclick="showSection('dashboard')">Dashboard</button>
+                <button onclick="showSection('users')">Users</button>
+                <button onclick="logout()">Logout</button>
+            </nav>
+            <main id="content-area">
+                <div id="view-dashboard"><h1>Overview</h1><div id="stats" class="grid"></div></div>
+                <div id="view-users" class="hidden"><h1>Users</h1><button onclick="openModal()">Add User</button><table id="userTable"></table></div>
+            </main>
+        </section>
+    </div>
+    <script type="module" src="script.js"></script>
+</body>
+                                                                                                                                                 </html>
+                                                                                                                                                 
